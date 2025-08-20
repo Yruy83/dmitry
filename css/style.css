@@ -1,0 +1,85 @@
+@import url("./reset.css");
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  overflow: clip;
+}
+
+.wrapper > .page {
+  flex-grow: 1;
+}
+
+[class*="__container"] {
+  max-width: 1320px;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+
+.header,
+.page,
+.footer {
+  padding: 30px 0;
+}
+
+.header {
+  color: #000000;
+  background-color: #a27cdf;
+}
+
+.header__text {
+  font-size: 32px;
+}
+
+.header__text > *,
+.page__text > *,
+.footer__text > * {
+  text-align: center;
+}
+
+.page {
+  background-color: #5d67c9;
+}
+
+.page__text > * {
+  margin-bottom: 20px;
+}
+
+.page__text h2 {
+  font-size: 28px;
+}
+
+.page__text p {
+  font-size: 20px;
+	text-align: center;
+}
+
+.page__text > :last-child {
+  margin-bottom: 0;
+}
+
+.footer {
+	background-color: #000000;
+}
+
+.footer__text {
+	font-size: 20px;
+	color: #ffffff;
+}
+
+.answers {
+  display: flex;
+  justify-content: center;
+  column-gap: 150px;
+  font-size: 20px;
+}
+
+.answers__correct-block,
+.answers__uncorrect-block,
+.answers__correct-list,
+.answers__uncorrect-list {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
